@@ -11,6 +11,7 @@ A copilot for the Even Realities G2 smart glasses that shows what to say in unde
 **How it works.** G2 plugin (TypeScript) → backend in Docker on Railway with Postgres → speech-to-text (Deepgram) → language models (OpenRouter, OpenAI) → markdown memory in git.
 
 **Numbers** (source: git and the GitHub API, 1 Dec 2026)
+
 - 868 commits on main, 15 Jul → 30 Nov 2026
 - 400 pull requests, 336 merged
 - ~166k lines of code (tokei), 376 test files
